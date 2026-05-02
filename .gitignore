@@ -1,0 +1,12 @@
+# 1. Ignore everything by default
+*
+
+# 2. Allow the .gitignore file itself
+!.gitignore
+
+# 3. Allow only the specific app.py inside the subfolder
+!profile_app/
+!profile_app/app.py
+
+# 4. Allow all Jupyter Notebook files
+!*.ipynb
